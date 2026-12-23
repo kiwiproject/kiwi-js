@@ -40,8 +40,8 @@
   },
   "devDependencies": {
     "semantic-release": "^26.0.1",
-    "@babel/core": "8.1.5",
-    "@babel/preset-env": "8.0.7",
+    "@babel/core": "8.1.8",
+    "@babel/preset-env": "8.1.4",
     "@babel/preset-typescript": "8.0.7",
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
@@ -49,12 +49,12 @@
     "@types/express": "5.0.6",
     "@types/node": "26.6.12",
     "babel-jest": "30.5.2",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "jest": "30.5.2",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "5.9.3",
     "typescript-eslint": "8.74.0"
   }
